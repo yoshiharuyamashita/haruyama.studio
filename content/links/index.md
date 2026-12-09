@@ -11,4 +11,6 @@ links:
     url: "https://haruyama-studio.square.site/events"
   - label: "New Makers of 2026 · CAA Gallery"
     url: "https://caagallery.org.uk/new-makers-2026"
+  - label: "Shop"
+    url: "https://caagallery.org.uk/artist/yoshiharu-yamashita"
 ---
